@@ -1,0 +1,9 @@
+rag_env/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.db
+*.log
+.env
+drug_rag_index/
